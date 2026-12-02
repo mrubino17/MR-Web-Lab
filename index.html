@@ -28,16 +28,16 @@
     @keyframes spin{to{transform:rotate(360deg)}}.core{position:relative;width:180px;height:180px;border:1px solid rgba(105,170,245,.38);border-radius:28px;transform:rotate(-8deg);background:linear-gradient(145deg,rgba(24,43,68,.92),rgba(12,20,34,.9));box-shadow:0 24px 80px rgba(0,0,0,.35),inset 0 0 40px rgba(105,170,245,.08);display:grid;place-items:center}
     .core-inner{transform:rotate(8deg);text-align:center}.core-symbol{font-size:46px;font-weight:800;letter-spacing:-.1em;color:#d9eaff}.core-caption{font:9px var(--mono);letter-spacing:.2em;color:#7e9cbd;margin-top:10px}.float-tag{position:absolute;padding:10px 13px;border:1px solid var(--line);background:rgba(13,22,36,.9);backdrop-filter:blur(12px);border-radius:5px;font:10px var(--mono);color:#b6c8de;box-shadow:0 12px 30px #0004}.tag-a{top:24px;right:0}.tag-b{bottom:32px;left:0}.tag-c{right:12px;bottom:18px;color:var(--cyan)}
     .section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:26px}.section-kicker{font:10px var(--mono);letter-spacing:.18em;color:var(--blue);text-transform:uppercase}.section-head h2{font-size:30px;letter-spacing:-.05em;margin:10px 0 0}.section-note{font:10px var(--mono);color:#7e8da5}
-    .projects{padding:30px 0 100px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-    .project{position:relative;overflow:hidden;min-height:310px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,#121d2e,#0d1523);transition:transform .3s,border-color .3s}.project:hover{transform:translateY(-5px);border-color:rgba(105,170,245,.5)}
-    .project-art{height:164px;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 50% 100%,rgba(67,126,184,.24),transparent 58%),linear-gradient(120deg,#17263a,#0c1422)}
+    .projects{padding:30px 0 100px}.grid{display:grid;grid-template-columns:1.28fr .72fr;gap:18px;align-items:stretch}
+    .project{position:relative;overflow:hidden;min-height:390px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,#121d2e,#0d1523);transition:transform .3s,border-color .3s}.project:hover{transform:translateY(-5px);border-color:rgba(105,170,245,.5)}
+    .project-art{height:220px;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 50% 100%,rgba(67,126,184,.24),transparent 58%),linear-gradient(120deg,#17263a,#0c1422)}
     .project-art:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(151,180,215,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(151,180,215,.05) 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(to bottom,black,transparent)}
     .art-window{position:absolute;left:12%;right:12%;top:25px;height:118px;border:1px solid rgba(175,204,238,.35);border-radius:7px;background:rgba(7,13,23,.72);box-shadow:0 18px 36px #0005;transform:perspective(600px) rotateX(5deg)}
     .window-bar{height:17px;border-bottom:1px solid #ffffff18;display:flex;align-items:center;gap:4px;padding:0 8px}.window-bar i{width:4px;height:4px;border-radius:50%;background:#7297bd}.window-content{padding:12px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}.window-content b{height:55px;border-radius:3px;background:linear-gradient(145deg,rgba(95,155,215,.28),rgba(95,155,215,.04));border:1px solid #8eb7e522}.window-content b:first-child{grid-column:span 2}
     .art-realestate{background:radial-gradient(ellipse at 70% 80%,rgba(119,151,119,.27),transparent 50%),linear-gradient(120deg,#17251f,#101a22)}.art-realestate .window-content b{background:linear-gradient(145deg,rgba(143,173,133,.3),rgba(143,173,133,.04))}
-    .project-info{padding:21px 23px 22px}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.project-type{font:9px var(--mono);letter-spacing:.16em;color:#7f9dbd;text-transform:uppercase}.project-state{font:9px var(--mono);color:#83d4bd}.project h3{font-size:21px;letter-spacing:-.045em;margin:0 0 8px}.project p{font-size:12px;color:#9baac0;line-height:1.7;margin:0;max-width:470px}.project-link{display:inline-flex;gap:9px;align-items:center;margin-top:17px;font-size:11px;font-weight:700;color:#b9d7f8}.project-link span{transition:transform .2s}.project:hover .project-link span{transform:translateX(4px)}
+    .project-info{padding:24px 26px 26px}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.project-type{font:9px var(--mono);letter-spacing:.16em;color:#7f9dbd;text-transform:uppercase}.project-state{font:9px var(--mono);color:#83d4bd}.project h3{font-size:24px;letter-spacing:-.045em;margin:0 0 8px}.project p{font-size:12px;color:#9baac0;line-height:1.7;margin:0;max-width:470px}.project-link{display:inline-flex;gap:9px;align-items:center;margin-top:17px;font-size:11px;font-weight:700;color:#b9d7f8}.project-link span{transition:transform .2s}.project:hover .project-link span{transform:translateX(4px)}
     .planned{min-height:190px;border:1px dashed rgba(145,160,184,.25);border-radius:9px;padding:22px;background:rgba(13,21,34,.45);display:flex;flex-direction:column;justify-content:space-between}.planned .num{font:10px var(--mono);color:#6683a5}.planned h3{font-size:17px;margin:0 0 6px;letter-spacing:-.03em}.planned p{font-size:11px;color:#8291a8;margin:0;line-height:1.6}.planned .coming{font:9px var(--mono);letter-spacing:.13em;color:#77869c}
-    .planned-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .planned-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}\n    .project--featured{border-color:rgba(105,170,245,.34);background:linear-gradient(145deg,#142238,#0c1524)}.project--secondary{min-height:390px}.project--secondary .project-art{height:220px}\n    .project-visual{position:relative;height:100%;overflow:hidden;padding:24px 8%;display:flex;align-items:center;justify-content:center}\n    .project-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.035),transparent 70%);pointer-events:none}\n    .store-preview{width:100%;max-width:560px;position:relative;z-index:1;border:1px solid rgba(163,190,222,.25);border-radius:7px;background:#0d121c;box-shadow:0 22px 48px #0008;transform:perspective(900px) rotateY(-5deg) rotateX(2deg);overflow:hidden}\n    .store-top{height:24px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;background:#141d2a;border-bottom:1px solid #ffffff12;font:8px var(--mono);letter-spacing:.12em;color:#8da4c2}.store-top b{color:#eaf3ff}.store-body{display:grid;grid-template-columns:1.05fr .95fr;min-height:145px}.store-copy{padding:18px 16px}.store-copy small{font:7px var(--mono);letter-spacing:.15em;color:#6caef2}.store-copy strong{display:block;font:700 clamp(14px,2vw,23px)/1.05 var(--sans);letter-spacing:-.06em;margin:9px 0;color:#f0f5ff}.store-copy span{font-size:8px;color:#8ea0b8}.store-cta{display:inline-block;margin-top:12px;padding:6px 9px;background:#70aef0;color:#0b1220;font:700 7px var(--mono);border-radius:2px}.gpu-scene{position:relative;display:grid;place-items:center;background:radial-gradient(ellipse at center,rgba(61,125,205,.25),transparent 65%)}.gpu-card{width:72%;height:65px;border:1px solid #527ca9;border-radius:5px;background:linear-gradient(130deg,#1b2a3c,#0c1521);box-shadow:0 0 24px #3b83d533;display:flex;align-items:center;justify-content:center;gap:9px;transform:rotate(-8deg)}.gpu-fan{width:36px;height:36px;border:2px solid #6da8e5;border-radius:50%;box-shadow:inset 0 0 0 5px #172a40;position:relative}.gpu-fan:after{content:"";position:absolute;inset:10px;border-radius:50%;background:#83c6ff}.gpu-label{font:7px var(--mono);color:#c9dff9;letter-spacing:.12em}\n    .realty-preview{width:100%;max-width:390px;position:relative;z-index:1;border:1px solid rgba(204,211,185,.25);background:#f0eee5;color:#263b32;box-shadow:0 22px 48px #0007;transform:rotate(2deg);padding:15px}.realty-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #263b3222;padding-bottom:9px;font:8px var(--mono);letter-spacing:.12em}.realty-head strong{font:600 17px Georgia,serif;letter-spacing:-.04em}.realty-hero{margin-top:12px;min-height:110px;padding:14px;background:linear-gradient(135deg,rgba(35,59,49,.12),rgba(35,59,49,.02)),linear-gradient(155deg,#c9c9b6,#7f927e 55%,#344d40);display:flex;flex-direction:column;justify-content:end;color:#fff}.realty-hero strong{font:500 18px/1.1 Georgia,serif;max-width:180px}.realty-hero span{font:7px var(--mono);margin-top:8px;letter-spacing:.1em}.realty-lines{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}.realty-lines i{height:20px;background:#d8d8cc;border:1px solid #263b3210}\n    .project-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.project-tags span{font:8px var(--mono);color:#9fb5cf;border:1px solid #91a8c322;padding:6px 8px;border-radius:3px}.project--secondary .project-info{padding:21px}.project--secondary h3{font-size:21px}.project--secondary p{font-size:11px}\n    .roadmap-heading{display:flex;align-items:center;gap:14px;margin:44px 0 14px}.roadmap-heading h3{font-size:13px;letter-spacing:-.02em;margin:0}.roadmap-heading span{font:9px var(--mono);color:#7e8da5;letter-spacing:.12em}.roadmap-heading:after{content:"";height:1px;background:var(--line);flex:1}\n    @media(max-width:760px){.grid{grid-template-columns:1fr}.project,.project--secondary{min-height:0}.project-art,.project--secondary .project-art{height:190px}.store-body{min-height:125px}.realty-preview{max-width:330px}.project-tags{margin-top:12px}}
     .method{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:40px 0 44px;margin-bottom:75px;display:grid;grid-template-columns:1fr 2fr;gap:50px}.method h2{font-size:25px;letter-spacing:-.05em;margin:10px 0}.method p{font-size:12px;line-height:1.8;color:#96a5ba;margin:0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step small{font:9px var(--mono);color:var(--blue)}.step strong{display:block;font-size:13px;margin:9px 0 5px}.step span{font-size:11px;line-height:1.6;color:#8998ad}
     footer{padding:25px 0 35px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#718098;font:10px var(--mono);letter-spacing:.06em}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
@@ -64,17 +64,48 @@
     </section>
 
     <section class="wrap projects" id="projects">
-      <div class="section-head reveal"><div><div class="section-kicker">Selected explorations / 001—</div><h2>Proyectos en desarrollo</h2></div><div class="section-note">INDEPENDENT REPOSITORIES · PROJECT STATUS</div></div>
+      <div class="section-head reveal"><div><div class="section-kicker">Selected explorations / 001—</div><h2>Proyectos seleccionados</h2></div><div class="section-note">INDEPENDENT PROJECTS · SEPARATE REPOSITORIES</div></div>
       <div class="grid">
-        <article class="project reveal">
-          <div class="project-art art-realestate"><div class="art-window"><div class="window-bar"><i></i><i></i><i></i></div><div class="window-content"><b></b><b></b><b></b><b></b></div></div></div>
-          <div class="project-info"><div class="project-top"><span class="project-type">Real estate · Traslasierra</span><span class="project-state">● PROTOTYPE</span></div><h3>Raíces Traslasierra</h3><p>Concepto inmobiliario local con foco en territorio, propiedades y una experiencia de búsqueda clara.</p><a class="project-link" href="https://github.com/mrubino17/raices-traslasierra" target="_blank" rel="noreferrer">Explorar repositorio <span>↗</span></a></div>
+        <article class="project project--featured reveal">
+          <div class="project-art">
+            <div class="project-visual">
+              <div class="store-preview">
+                <div class="store-top"><b>TECHSTORE</b><span>COMPONENTS / GAMING / BUILDS</span><span>⌕　 BAG</span></div>
+                <div class="store-body">
+                  <div class="store-copy"><small>BUILD YOUR NEXT LEVEL</small><strong>Tu próximo<br>setup empieza acá.</strong><span>Hardware seleccionado para cada build.</span><br><span class="store-cta">EXPLORAR HARDWARE ↗</span></div>
+                  <div class="gpu-scene"><div class="gpu-card"><i class="gpu-fan"></i><span class="gpu-label">GEFORCE<br>RTX SERIES</span></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-top"><span class="project-type">E-commerce · Gaming & tech</span><span class="project-state">● PROTOTYPE</span></div>
+            <h3>TechStore</h3>
+            <p>Una tienda de hardware enfocada en gaming, con catálogo interactivo, fichas técnicas y un configurador de PC por componentes.</p>
+            <div class="project-tags"><span>HTML · CSS · JS</span><span>CATÁLOGO</span><span>PC BUILDER</span></div>
+            <a class="project-link" href="https://github.com/mrubino17/TechStore" target="_blank" rel="noreferrer">Ver código y desarrollo <span>↗</span></a>
+          </div>
         </article>
-        <article class="project reveal">
-          <div class="project-art"><div class="art-window"><div class="window-bar"><i></i><i></i><i></i></div><div class="window-content"><b></b><b></b><b></b><b></b></div></div></div>
-          <div class="project-info"><div class="project-top"><span class="project-type">E-commerce · Gaming & tech</span><span class="project-state">● IN PROGRESS</span></div><h3>Tech Store</h3><p>Tienda de tecnología orientada al universo gaming: catálogo, jerarquía comercial y una interfaz con más carácter.</p><a class="project-link" href="https://github.com/mrubino17/TechStore" target="_blank" rel="noreferrer">Explorar repositorio <span>↗</span></a></div>
+        <article class="project project--secondary reveal">
+          <div class="project-art art-realestate">
+            <div class="project-visual">
+              <div class="realty-preview">
+                <div class="realty-head"><strong>Raíces.</strong><span>TRASLASIERRA</span></div>
+                <div class="realty-hero"><strong>Hay lugares que se sienten como hogar.</strong><span>INMOBILIARIA · CÓRDOBA</span></div>
+                <div class="realty-lines"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-top"><span class="project-type">Real estate · Traslasierra</span><span class="project-state">● EARLY STAGE</span></div>
+            <h3>Raíces Traslasierra</h3>
+            <p>Concepto inmobiliario local. Dirección visual y estructura inicial para presentar propiedades y la región.</p>
+            <div class="project-tags"><span>HTML · CSS · JS</span><span>INSTITUCIONAL</span></div>
+            <a class="project-link" href="https://github.com/mrubino17/raices-traslasierra" target="_blank" rel="noreferrer">Ver código y desarrollo <span>↗</span></a>
+          </div>
         </article>
       </div>
+      <div class="roadmap-heading"><h3>En el horizonte</h3><span>CONCEPTOS POR EXPLORAR</span></div>
       <div class="planned-grid">
         <article class="planned reveal"><span class="num">003 / E-COMMERCE</span><div><h3>Petit A</h3><p>Tienda de juguetes y productos infantiles.</p></div><span class="coming">PLANNED EXPLORATION</span></article>
         <article class="planned reveal"><span class="num">004 / E-COMMERCE</span><div><h3>Estilo Chic</h3><p>Tienda de indumentaria femenina.</p></div><span class="coming">PLANNED EXPLORATION</span></article>
@@ -86,7 +117,7 @@
     </section>
 
     <section class="wrap method reveal" id="method">
-      <div><div class="section-kicker">How the lab works</div><h2>Del concepto<br>al sitio real.</h2><p>El laboratorio permite explorar decisiones visuales y funcionales antes de trasladarlas a un proyecto WordPress. Cada demo tiene su propio repositorio y evolución.</p></div>
+      <div><div class="section-kicker">How the lab works</div><h2>Del concepto<br>al sitio real.</h2><p>El laboratorio permite explorar decisiones visuales y funcionales antes de trasladarlas a un proyecto WordPress. Cada proyecto tiene su propio repositorio y evoluciona a su ritmo. Las demos públicas se enlazarán cuando estén desplegadas y verificadas.</p></div>
       <div class="steps">
         <div class="step"><small>01 / DEFINE</small><strong>Dirección</strong><span>Objetivo, audiencia, estructura y lenguaje visual.</span></div>
         <div class="step"><small>02 / DEVELOP</small><strong>Prototipo</strong><span>Interfaz responsive, interacción y contenido.</span></div>
