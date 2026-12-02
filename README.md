@@ -8,7 +8,7 @@ MR Web Lab brings together visual direction, UX/UI exploration, frontend prototy
 
 | Project | Category | Repository | Current stage |
 |---|---|---|---|
-| [TechStore](https://github.com/mrubino17/TechStore) | Gaming hardware e-commerce | [Source](https://github.com/mrubino17/TechStore) | Frontend prototype with catalog, product pages, and PC Builder |
+| [TechStore](https://github.com/mrubino17/TechStore) | Gaming hardware e-commerce | [Demo](https://mrubino17.github.io/TechStore/) · [Source](https://github.com/mrubino17/TechStore) | Published static prototype with catalog, product pages, and PC Builder |
 | [Raíces Traslasierra](https://github.com/mrubino17/raices-traslasierra) | Real estate | [Source](https://github.com/mrubino17/raices-traslasierra) | Early frontend prototype |
 
 See the [project index](projects/README.md) for the portfolio roadmap.
