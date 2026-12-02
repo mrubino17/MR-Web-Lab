@@ -6,7 +6,7 @@ Each substantial website concept has its own GitHub repository. This page is the
 
 | Project | Category | Repository | Current stage |
 |---|---|---|---|
-| TechStore | Gaming hardware e-commerce | [mrubino17/TechStore](https://github.com/mrubino17/TechStore) | Frontend prototype: homepage, catalog, product details, and PC Builder |
+| TechStore | Gaming hardware e-commerce | [Demo](https://mrubino17.github.io/TechStore/) · [Source](https://github.com/mrubino17/TechStore) | Published static prototype: homepage, catalog, product details, and PC Builder |
 | Raíces Traslasierra | Real estate | [mrubino17/raices-traslasierra](https://github.com/mrubino17/raices-traslasierra) | Early prototype: visual direction and initial implementation |
 
 ## Planned explorations
@@ -29,4 +29,4 @@ Use short, lowercase repository names with hyphens, for example:
 - `petit-a`
 - `tech-store`
 
-Each project repository should include its own README, source files, assets, and deployment notes. A project should only be presented as a live demo once its deployment is available and tested.
+Each project repository should include its own README, source files, assets, and deployment notes. A project should only be presented as a live demo once its deployment is available and tested. TechStore's GitHub Pages deployment workflow has completed successfully.
