@@ -1,14 +1,27 @@
 # Website projects
 
-Each website is maintained in its own GitHub repository. This file is the central index; it does not contain the source code of the individual sites.
+Each substantial website concept has its own GitHub repository. This page is the central index for projects developed within MR Web Lab; it does not contain their source code.
 
-## In progress
+## Active projects
 
-| Project | Category | Repository | Status |
+| Project | Category | Repository | Current stage |
 |---|---|---|---|
-| Raíces Traslasierra | Real estate | To be created | Brief and direction defined |
+| TechStore | Gaming hardware e-commerce | [mrubino17/TechStore](https://github.com/mrubino17/TechStore) | Frontend prototype: homepage, catalog, product details, and PC Builder |
+| Raíces Traslasierra | Real estate | [mrubino17/raices-traslasierra](https://github.com/mrubino17/raices-traslasierra) | Early prototype: visual direction and initial implementation |
 
-## Project naming
+## Planned explorations
+
+These are concepts on the roadmap, not completed websites:
+
+| Concept | Category | Planned focus |
+|---|---|---|
+| Petit A | Children's store | Toys and children's products |
+| Estilo Chic | Fashion e-commerce | Women's clothing |
+| Fashion Street | Fashion e-commerce | Urban clothing and streetwear |
+| Mente Sana | Institutional | Psychology professional website |
+| Derecho en Línea | Institutional | Legal services website |
+
+## Project conventions
 
 Use short, lowercase repository names with hyphens, for example:
 
@@ -16,4 +29,4 @@ Use short, lowercase repository names with hyphens, for example:
 - `petit-a`
 - `tech-store`
 
-Each project repository should include its own README, source files, assets, and deployment notes.
+Each project repository should include its own README, source files, assets, and deployment notes. A project should only be presented as a live demo once its deployment is available and tested.
